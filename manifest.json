@@ -1,0 +1,19 @@
+{
+  "name": "ريف المدينة - Reef Al Madina",
+  "short_name": "ريف المدينة",
+  "description": "تطبيق ريف المدينة للتسوق والطلبات أونلاين",
+  "start_url": "reef9_v12.html",
+  "display": "standalone",
+  "background_color": "#1a7a3c",
+  "theme_color": "#1a7a3c",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3081/3081840.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
